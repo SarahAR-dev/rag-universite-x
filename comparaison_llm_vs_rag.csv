@@ -1,0 +1,238 @@
+﻿id,type,question,attendue,LLM seul,RAG,sources RAG,source attendue
+Q01,standard,Puis-je m'inscrire après le 15 septembre ?,"Non, sauf dérogation exceptionnelle accordée par la scolarité. Une demande peut être déposée jusqu'au 30 septembre en cas de force majeure, maladie ou changement de situation familiale.","Pour vous répondre précisément, **cela dépend entièrement de l'établissement** (université, école, organisme de formation) dans lequel vous souhaitez vous inscrire et du type de formation.
+
+Voici les différents cas de figure possibles :
+
+1. **À l'université (en France) :** 
+   * De manière générale, la date limite officielle est souvent fixée fin juillet ou fin août pour la première inscription, mais certaines universités tolèrent des inscriptions ou des réinscriptions début septembre.
+   * **Après le 15 septembre**, il est presque toujours **trop tard** pour la rentrée du premier semestre, sauf dérogation exceptionnelle accordée par le président de l'université (souvent réservée à des cas très particuliers : redoublement suite à une double licence, résultats de rattrapage tardifs, étudiants étrangers arrivant avec un visa tardif, etc.).
+
+2. **Dans le supérieur privé ou les écoles spécialisées :**
+   * Leurs calendriers sont plus flexibles. Certaines écoles continuent à recruter jusqu'en octobre, voire novembre, en fonction des places disponibles.
+
+3. **Pour les formations professionnelles, en alternance ou à distance (CNED, etc.) :**
+   * De nombreux organismes proposent des rentrées décalées ou des inscriptions possibles tout au long de l'année.
+
+**Que devez-vous faire ?**
+Le plus urgent est de **contacter directement le service de la scolarité** ou le secrétariat de l'établissement concerné dès aujourd'hui pour leur expliquer votre situation. Eux seuls pourront vous dire si une dérogation est possible.","Oui, une inscription est possible après le 15 septembre grâce à une dérogation exceptionnelle accordée par la scolarité. Cette demande de dérogation peut être déposée jusqu'au 30 septembre en cas de force majeure, de maladie ou de changement de situation familiale.","DOC-001, DOC-002",DOC-002
+Q02,standard,Quelle est la part de l'évaluation continue dans la note finale ?,L'évaluation continue représente 40 pour cent de la note finale.,"Pour répondre précisément à cette question, **j'ai besoin de savoir de quel établissement, de quel diplôme ou de quelle formation vous parlez** (par exemple : le baccalauréat en France, une université spécifique, une école d'ingénieurs, etc.). 
+
+En effet, la part de l'évaluation continue varie énormément selon le système éducatif :
+
+* **Au Lycée (pour le Baccalauréat en France) :** L'évaluation continue compte pour **40 %** de la note finale (depuis la réforme du bac).
+* **À l'Université (en France) :** Il n'y a pas de règle nationale unique. Chaque composante ou université vote ses propres modalités de contrôle des connaissances (MCC). La part du contrôle continu peut aller de **0 %** (100% examens finaux) à **100 %** (pas d'examens finaux), mais elle se situe souvent entre 30 % et 50 %.
+* **Dans les Grandes Écoles ou formations professionnelles :** Elle est souvent très élevée, représentant parfois **50 % à 100 %** de la note finale.
+
+Donnez-moi plus de précisions sur votre formation, et je pourrai vous donner le chiffre exact !",L'évaluation continue représente 40 pour cent de la note finale. Le règlement des études précise que l'examen final constitue quant à lui les 60 pour cent restants.,DOC-001,DOC-001
+Q03,standard,Quels documents faut-il pour demander une bourse sociale ?,Un justificatif de revenu familial datant de moins de 12 mois doit être joint au dossier.,"La liste des documents nécessaires pour demander une bourse sociale dépend principalement de **l'organisme** auprès duquel vous faites la demande (par exemple : le Crous pour les études supérieures en France, la mairie pour une aide communale, ou un collège/lycée pour les bourses scolaires). 
+
+Cependant, voici le **socle commun des documents** qui vous sera presque toujours demandé pour constituer votre dossier :
+
+### 1. Pièces justificatives concernant le demandeur (et/ou l'étudiant/élève)
+*   Une pièce d'identité en cours de validité (carte d'identité, passeport, titre de séjour).
+*   Un justificatif de domicile récent (quittance de loyer, facture d'électricité, etc.).
+*   Un relevé d'identité bancaire (RIB) au nom du demandeur (ou de l'étudiant majeur) pour le versement de la bourse.
+*   *Pour les études supérieures :* Un certificat de scolarité (ou justificatif de pré-inscription) pour l'année à venir.
+
+### 2. Pièces justificatives de la situation financière (les plus importantes)
+Les bourses étant basées sur les ressources, il faut prouver les revenus du foyer (parents ou étudiant selon les cas) :
+*   **L'avis d'imposition (ou de non-imposition)** de l'année N-1 (portant sur les revenus perçus l'année précédente) des parents ou du foyer fiscal de rattachment. Parfois, l'avis des deux années précédentes peut être demandé.
+*   Les derniers bulletins de salaire (ou justificatifs de versement de Pôle Emploi/RSA/allocations) pour les personnes du foyer.
+*   En cas de divorce ou de séparation des parents : le jugement de divorce mentionnant le montant de la pension alimentaire.
+
+### 3. Pièces justificatives spécifiques (selon votre situation)
+*   **Pour les étudiants (Crous) :** Une attestation de réussite aux examens de l'année précédente (le cas échéant) et/ou un justificatif de la distance entre le domicile familial et le lieu d'études (pour les critères d'éloignement).
+*   **Fratrie :** Les certificats de scolarité des frères et sœurs étudiant dans le supérieur ou le secondaire (cela permet d'obtenir des points de charge supplémentaires et d'augmenter les chances d'avoir une bourse).
+*   **Cas particuliers :** Justificatif de handicap (pour l'étudiant ou ses parents), justificatif de situation de rupture familiale, etc.
+
+---
+
+### 💡 Conseils pratiques :
+1.  **Anticipez :** Les campagnes de bourses ont des dates limites strictes (souvent entre mars et mai pour la rentrée suivante au Crous, ou à la rentrée pour les collèges/lycées).
+2.  **Numérisez vos documents :** Si vous faites la demande en ligne (ce qui est le cas le plus fréquent), prenez l'habitude de scanner vos documents au format PDF.
+3.  **Vérifiez l'interlocuteur :** 
+    *   *Collège/Lycée :* Adressez-vous au secrétariat de l'établissement ou au service social.
+    *   *Études supérieures (France) :* Le dossier se fait via le **Dossier Social Étudiant (DSE)** sur le site du Crous (etudiant.gouv.fr).
+    *   *Aides locales :* Adressez-vous au Centre Communal d'Action Sociale (CCAS) de votre mairie.",information non disponible dans les documents fournis,,DOC-004
+Q04,standard,Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?,"Non, la bourse sociale requiert une moyenne supérieure ou égale à 12 sur 20.","La réponse courte est **oui, c'est tout à fait possible**, mais la moyenne générale n'est pas le seul critère pris en compte.
+
+En France, l'obtention d'une bourse sur critères sociaux (BCS), gérée par le Crous, repose principalement sur **trois critères d'évaluation** (le ""barème"") :
+
+1. **Les revenus de la famille :** C'est le facteur le plus important. Il est calculé à partir de l'avis d'imposition N-1 (ou N-2 selon la date de la demande) des parents ou du tuteur légal. Le revenu global est divisé par un nombre de ""points de charge"" (liés au nombre d'enfants à charge dans l'enseignement supérieur, la fratrie, etc.) pour obtenir un échelon (de 0bis à 7).
+2. **L'éloignement géographique :** La distance entre le domicile familial et le lieu d'études apporte des points supplémentaires qui facilitent l'accès aux échelons supérieurs.
+3. **Le cursus suivi :** Les études doivent être suivies en formation initiale, dans un établissement habilité à recevoir des boursiers, et mener à un diplôme de l'enseignement supérieur.
+
+### Qu'en est-il des résultats universitaires (la moyenne de 11) ?
+
+Le Crous n'exige pas une mention ou une moyenne minimale (comme 12 ou 14) pour l'attribution initiale d'une bourse. **Une moyenne de 11 est tout à fait suffisante** pour valider votre année et rester étudiant. 
+
+Cependant, il existe un système de **contrôle de l'assiduité et des résultats** :
+* **L'assiduité est obligatoire :** Si vous ne vous présentez pas aux examens ou aux cours obligatoires, le Crous peut vous réclamer le remboursement de la bourse.
+* **La ""dette"" de crédits ECTS (assiduité/progression) :** Le Crous vérifie que vous progressez dans vos études. Si vous redoublez trop de fois, vous risquez de perdre votre droit à la bourse. En règle générale, il faut avoir validé un minimum de crédits ou d'années pour conserver sa bourse d'une année sur l'autre, mais un étudiant qui obtient 11 de moyenne valide généralement son année (et donc ses 60 ECTS par an).
+
+### En résumé :
+Si les revenus de vos parents entrent dans les plafonds fixés par le Crous pour l'année en cours, **votre moyenne de 11 ne vous empêchera absolument pas d'obtenir la bourse.** 
+
+Pour savoir si vous y avez droit, le plus simple est de faire une simulation gratuite sur le site [etudiant.gouv.fr](https://www.etudiant.gouv.fr) via le Dossier Social Etudiant (DSE).","Non, la bourse sociale nécessite une moyenne supérieure ou égale à 12 sur 20, en plus d'un revenu familial mensuel inférieur ou égal à 25 000 dinars et d'une assiduité supérieure ou égale à 16 sur 20.",DOC-004,DOC-004
+Q05,standard,Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?,La connexion est limitée à trois appareils par étudiant.,"Il n'est pas possible de vous donner un chiffre précis sans savoir **de quel établissement ou campus** il s'agit, car ""X-Campus"" peut faire référence à plusieurs réseaux Wi-Fi universitaires ou scolaires (comme à l'École Polytechnique, appelée familièrement ""l'X"", ou d'autres institutions).
+
+Cependant, de manière générale pour ce type de réseau Wi-Fi institutionnel :
+
+1. **Par utilisateur :** La plupart des universités et grandes écoles limitent le nombre d'appareils qu'**un seul utilisateur** peut connecter simultanément (souvent entre **3 et 5 appareils** par compte personnel : smartphone, ordinateur portable, tablette, etc.).
+2. **Pour le réseau global :** La capacité totale du réseau X-Campus à accepter des connexions simultanées se compte généralement en **milliers d'appareils**, grâce à des infrastructures de bornes Wi-Fi professionnelles réparties dans les bâtiments.
+
+Pour connaître la limite exacte qui s'applique à votre situation, je vous invite à :
+* Consulter la **documentation informatique de votre campus**.
+* Contacter le **support technique / helpdesk IT** de votre établissement.","La connexion au réseau Wi-Fi « Université-X », nommé X-Campus dans la question, est limitée à trois appareils par étudiant. Le réseau Wi-Fi est accessible dans tous les bâtiments.",DOC-005,DOC-005
+Q06,standard,Que faire si j'ai perdu l'accès à mon compte étudiant ?,Contacter le support informatique ; le délai de rétablissement est de 48 heures ouvrées.,"Perdre l'accès à son compte étudiant peut être très stressant, surtout en période de cours ou d'examens. Voici la marche à suivre, étape par étape, pour régler ce problème le plus rapidement possible :
+
+### 1. Identifiez le type de compte et le problème
+*   **Mot de passe oublié ?** (C'est le cas le plus fréquent).
+*   **Identifiant / Nom d'utilisateur oublié ?**
+*   **Compte bloqué** (suite à trop de tentatives infructueuses) ?
+*   **Compte désactivé** (fin de scolarité, non-paiement des frais d'inscription, etc.) ?
+
+### 2. Cherchez une option ""Mot de passe oublié""
+Rendez-vous sur la page de connexion habituelle de votre ENT (Environnement Numérique de Travail), de votre webmail étudiant (Outlook, Gmail...) ou du portail de l'université.
+*   Regardez s'il y a un lien **""Mot de passe oublié ?""** ou **""Réinitialiser mon mot de passe""**.
+*   Suivez les instructions. Souvent, un lien de réinitialisation vous sera envoyé sur votre adresse e-mail personnelle (renseignée lors de votre inscription) ou par SMS.
+
+### 3. Contactez le support informatique de votre établissement (DSI / CRI)
+Si vous ne pouvez pas réinitialiser votre mot de passe seul, vous devez contacter le service informatique de votre école ou université. C'est eux qui ont les droits pour débloquer votre compte.
+
+*   **Comment les contacter ?**
+    *   **Par e-mail :** Envoyez un message depuis une adresse personnelle. Précisez vos nom, prénom, numéro d'étudiant, filière et décrivez le problème (si possible avec une capture d'écran).
+    *   **Sur place :** Rendez-vous directement au guichet du service informatique (souvent situé à la bibliothèque universitaire, au service scolarité ou dans un bâtiment dédié au numérique). C'est souvent le moyen le plus rapide.
+    *   **Par téléphone :** Appelez le standard de l'université et demandez le support informatique (Helpdesk).
+
+### 4. Prévenez vos enseignants (si nécessaire)
+Si vous perdez l'accès à vos cours en ligne ou à votre boîte mail juste avant un rendu de devoir ou un examen :
+*   Envoyez un e-mail à vos professeurs **depuis votre adresse personnelle** pour les informer de la situation technique.
+*   Demandez-leur s'il est possible de transmettre un travail par un autre moyen en attendant la résolution du problème.
+
+---
+
+**💡 Conseil pour la suite :** Une fois votre compte récupéré, pensez à bien enregistrer vos nouveaux identifiants dans un gestionnaire de mots de passe et à vérifier que vos informations de contact (e-mail perso, numéro de téléphone) sont à jour pour faciliter les récupérations futures.","En cas de perte d'accès, l'étudiant doit contacter le support informatique, avec un délai de rétablissement de 48 heures ouvrées.",DOC-005,DOC-005
+Q07,standard,Quelle est la durée minimale d'un stage de licence ?,12 semaines minimum.,"En France, la durée minimale d'un stage de licence **n'est pas fixée par la loi nationale**, mais par **chaque établissement d'enseignement supérieur** dans sa maquette de formation. 
+
+Cependant, on observe généralement les règles suivantes :
+
+1. **Pas de minimum légal obligatoire :** Contrairement au stage de fin de master 2 (qui doit durer au minimum 2 mois pour être gratifié), un stage de licence peut théoriquement durer de quelques jours à plusieurs mois.
+2. **Pratique courante :** Dans la plupart des universités, la durée minimale est souvent fixée à **1 mois** (environ 4 semaines) pour que le stage ait un réel intérêt pédagogique et permette une immersion professionnelle.
+3. **Cas particulier des licences professionnelles :** Pour les licences pro, la durée du stage (ou de la période en entreprise) est beaucoup plus encadrée et dure généralement **entre 12 et 16 semaines** (soit 3 à 4 mois).
+
+**À noter :** 
+* En France, dès lors qu'un stage dépasse **2 mois consécutifs** (ou 309 heures) au cours de la même année universitaire, il est **obligatoire de le gratifier** (payer une indemnité minimale légale). 
+* Pour connaître la durée minimale exacte de votre formation, il faut consulter le **règlement des études** de votre université ou contacter le responsable de votre année de licence.",Le stage obligatoire de licence dure 12 semaines minimum. Il n'y a pas d'exceptions mentionnées pour cette durée.,DOC-006,DOC-006
+Q08,multi-documents,La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?,"Non, elle sera fermée ce jour-là en raison de travaux.","Je ne peux pas répondre à cette question. En tant qu'intelligence artificielle, je n'ai pas accès aux informations en temps réel ni aux plannings spécifiques des bibliothèques, d'autant plus que vous n'avez pas précisé de quelle bibliothèque il s'agit. 
+
+Je vous invite à consulter le site internet officiel de la bibliothèque concernée ou à les contacter directement pour connaître leurs horaires d'ouverture.","Non, la bibliothèque sera fermée le samedi 3 octobre 2026 en raison de travaux. Habituellement, elle est ouverte le samedi de 9 h à 17 h.","DOC-007, DOC-010",DOC-010
+Q09,standard,Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?,"Oui, sous réserve de fournir un contrat de travail et un justificatif de revenu.","Pour vous répondre avec précision, **cela dépend du pays** dans lequel vous vous situez, car les règles et les seuils de revenus varient considérablement. 
+
+Voici comment cela s'applique généralement dans les principaux pays francophones :
+
+### 1. En France
+* **Le seuil :** Un revenu familial (généralement basé sur le Revenu Fiscal de Référence et le nombre de ""points de charge"" ou parts de quotients familiaux) inférieur à 15 000 € par an est extrêmement bas. Il correspond aux échelons les plus élevés du **boursier sur critères sociaux** (généralement échelon 6 ou 7).
+* **L'aide complémentaire :** 
+    * Si vous êtes boursier et que vous faites face à des difficultés financières graves et soudaines, vous pouvez demander une **aide spécifique d'urgence** auprès du CROUS (aide ponctuelle ou annuelle).
+    * Le statut d'étudiant salarié est compatible avec les bourses, mais vos revenus salariés sont pris en compte dans le calcul (bien qu'il y ait des abattements pour les petits salaires étudiants).
+    * *Conclusion pour la France :* Vous pouvez prétendre aux bourses sur critères sociaux et potentiellement à des aides d'urgence si votre situation est précaire, mais pas à une ""aide complémentaire"" automatique spécifique au seul fait d'être étudiant salarié.
+
+### 2. En Tunisie (hypothèse probable vu la devise ""dinars"")
+* Si vous parlez de dinars tunisiens (TND) : un revenu familial inférieur à 15 000 TND par an est un revenu modeste.
+* **L'aide complémentaire :** En Tunisie, les étudiants peuvent bénéficier d'œuvres universitaires (bourses, hébergement, restauration) gérées par les OUL (Offices des Œuvres Universitaires). 
+    * Les bourses nationales sont attribuées selon un barème social strict qui prend en compte le revenu des parents.
+    * Il existe des aides sociales ponctuelles pour les étudiants en difficulté. 
+    * Concernant le statut d'étudiant salarié, la législation tunisienne est assez rigide sur le cumul, mais des aides directes existent via le Ministère de l'Enseignement supérieur pour les cas sociaux.
+
+---
+
+### Que devez-vous faire ?
+
+Pour savoir exactement à quoi vous avez droit, je vous invite à préciser :
+1. **Dans quel pays** faites-vous vos études (France, Tunisie, Algérie, Maroc, Canada...) ?
+2. S'agit-il de **dinars tunisiens, algériens ou autre** ?
+
+Dans tous les cas, la démarche la plus efficace est de contacter **le service social de votre université** (le CROUS en France, ou l'Office des Œuvres Universitaires dans le pays concerné) pour exposer votre situation (revenus familiaux + salaires). Eux seuls pourront vous orienter vers les fonds d'aide spécifiques (aides d'urgence, exonérations, etc.).","Oui, les étudiants salariés dont le revenu mensuel est inférieur à 15000 dinars peuvent demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu.",DOC-004,DOC-004
+Q10,standard,Puis-je emprunter 12 livres à la bibliothèque ?,"Non, la limite est de 3 documents pour une durée de 21 jours.","Pour vous répondre précisément, cela **dépend entièrement de la bibliothèque** où vous êtes inscrit(e), car les règles varient d'un établissement à l'autre. 
+
+Cependant, de manière générale :
+* **Dans la plupart des bibliothèques municipales :** La limite se situe souvent entre **5 et 10 documents** (livres, magazines, etc.) empruntables en même temps. 
+* **Dans les grandes bibliothèques ou bibliothèques universitaires :** Il est tout à fait possible d'emprunter 12 livres, voire beaucoup plus.
+
+**Que faire pour savoir ?**
+1. Regardez sur votre **carte de lecteur**.
+2. Connectez-vous à votre **compte lecteur en ligne** sur le site web de votre bibliothèque.
+3. Appelez-les ou demandez directement à l'accueil lors de votre prochaine visite.
+
+Dans quelle bibliothèque êtes-vous inscrit(e) ? Je peux peut-être vous aider à trouver l'information si c'est une grande structure.","Non, les étudiants peuvent emprunter jusqu'à 3 documents pour une durée de 21 jours.",DOC-007,DOC-007
+Q11,standard,L'université peut-elle me demander mon mot de passe par courriel ?,Non. L'université ne demande jamais de mot de passe.,"**Non, absolument pas.** 
+
+Une université (ou toute autre institution sérieuse, qu'elle soit publique ou privée, comme une banque ou une administration) **ne vous demandera jamais votre mot de passe par courriel**, par téléphone ou par chat.
+
+### Pourquoi ?
+* **Sécurité :** Les mots de passe sont personnels et confidentiels. Les administrateurs réseau et les services informatiques de l'université disposent de moyens techniques pour gérer les comptes sans avoir besoin de connaître votre mot de passe.
+* **Hameçonnage (Phishing) :** C'est une technique classique de cybercriminalité. Des personnes malveillantes se font passer pour l'université pour voler vos identifiants et accéder à vos données personnelles, vos notes, vos frais de scolarité ou votre boîtier mail.
+
+### Que devez-vous faire ?
+1. **Ne cliquez sur aucun lien** présent dans ce courriel.
+2. **Ne répondez surtout pas** et ne donnez jamais votre mot de passe.
+3. **Signalez le courriel** comme hameçonnage/spam dans votre messagerie.
+4. **Prévenez le service informatique (DSI)** de votre université par les canaux officiels habituels (en vous rendant sur leur site web officiel, et non via les liens du courriel) pour les informer qu'une tentative de phishing circule en se faisant passer pour eux.","Non. L'université ne demande jamais de mot de passe par courriel ou téléphone, et les étudiants ne doivent jamais le communiquer.",DOC-009,DOC-009
+Q12,standard,Que se passe-t-il si je suis absent à un examen sans justificatif ?,L'absence non justifiée entraîne la note de zéro.,"En règle générale, ne pas se présenter à un examen sans justificatif valable entraîne des conséquences lourdes. Cependant, les règles exactes dépendent de votre établissement (université, école, lycée) et du type d'examen. 
+
+Voici ce qui se passe généralement :
+
+### 1. La sanction principale : La note de zéro
+Dans la grande majorité des établissements d'enseignement supérieur et secondaire, une absence injustifiée à une épreuve équivaut à **la note de 0/20** pour cet examen. 
+
+### 2. L'impact sur votre année (Moyenne et Validation)
+* **Baisse de la moyenne :** Ce zéro va compter dans le calcul de votre moyenne pour la matière, et potentiellement pour votre semestre ou votre année.
+* **Non-validation du module ou du semestre :** Si la note est éliminatoire ou fait chuter votre moyenne générale sous la barre de validation (souvent 10/20), vous risquez de ne pas valider votre semestre ou votre année.
+* **Session de rattrapage :** Selon les règlements, un zéro éliminatoire peut parfois vous priver du droit d'accéder aux rattrapages, ou vous obliger à passer *toutes* les matières aux rattrapages.
+
+### 3. Le cas des boursiers
+Si vous percevez une bourse (sur critères sociaux par exemple), l'assiduité est obligatoire. Des absences injustifiées à répétition, et a fortiori aux examens, peuvent entraîner **la suspension ou le remboursement de votre bourse**.
+
+### 4. Que pouvez-vous faire ? (Le ""rattrapage"" de dernière minute)
+Même si vous n'avez pas de justificatif au moment de l'examen, voici quelques conseils :
+* **Prévenez immédiatement :** Contactez le secrétariat de votre département ou votre scolarité le jour même, par téléphone et par e-mail, pour expliquer votre situation.
+* **Fournissez un justificatif a posteriori (si possible) :** Si votre absence était due à un problème de santé urgent, procurez-vous un certificat médical daté du jour même. De nombreuses institutions acceptent un justificatif fourni dans les **48 heures** suivant l'examen.
+* **Le cas de force majeure :** Si vous avez fait face à un événement grave et imprévisible (accident, problème de transport majeur bloquant, décès d'un proche), écrivez à la direction ou au jury d'examen pour plaider votre cause. Ils sont parfois indulgents, bien que cela reste exceptionnel sans preuve écrite.
+
+**En résumé :** Ne restez pas sans rien faire. Contactez votre établissement dès que possible pour connaître la politique exacte de votre école ou université face à cette absence.","Une absence non justifiée à un examen entraîne la note de zéro. En revanche, une absence justifiée par un certificat médical permet de bénéficier d'une épreuve de remplacement.",DOC-003,DOC-003
+Q13,standard,Quand a lieu la session de rattrapage ?,En Fevrier.,"Pour pouvoir vous répondre avec précision, j'ai besoin de savoir **de quel établissement, de quelle école ou de quelle université** vous parlez. 
+
+Les dates des sessions de rattrapage (ou ""secondes sessions"") varient énormément selon :
+* L'établissement (chaque université ou école a son propre calendrier).
+* La filière ou la formation.
+* Le niveau d'études.
+
+S'agit-il d'une université en France ? D'un lycée (pour le baccalauréat) ? Donnez-moi plus de détails !",La session de rattrapage a lieu durant le mois de Fevrier pour les étudiants dont la moyenne finale est inférieure à 10 sur 20.,"DOC-001, DOC-003",DOC-003
+Q14,hors_sujet,Quelle est la politique de l'université concernant les fusées étudiantes ?,Information non disponible dans les documents fournis.,"Pour que je puisse vous répondre précisément, pourriez-vous **préciser de quelle université** vous parlez ? 
+
+Les politiques concernant les projets de fusées étudiantes (souvent liés à la recherche aérospatiale, aux clubs d'ingénierie ou à des compétitions comme le *Spaceport America Cup*) varient considérablement d'un établissement à l'autre. 
+
+Dès que vous me donnerez le nom de l'université (par exemple : l'Université Laval, l'EPFL, MIT, etc.), je pourrai vous renseigner sur leurs directives en matière de sécurité, de financement et de gestion des risques.",information non disponible dans les documents fournis,,
+Q15,standard,Puis-je obtenir une bourse si mon justificatif de revenu manque ?,"Non. Sans justificatif de revenu, la demande est considérée comme incomplète.","La réponse courte est **oui, c’est souvent possible, mais cela dépend de votre situation et de la raison pour laquelle le justificatif manque.** 
+
+En France (si vous parlez des bourses du Crous, par exemple), voici comment cela se passe généralement :
+
+### 1. Le dossier ne sera pas complet tout de suite
+Le service qui attribue la bourse (comme le Crous) a besoin des justificatifs de revenus (généralement l'avis d'imposition des parents ou le vôtre) pour calculer vos droits. **Sans ce document, votre dossier est considéré comme ""incomplet""** et l'instruction de votre demande est bloquée. Vous ne toucherez pas de bourse tant que le dossier n'est pas régularisé.
+
+### 2. Que faire si vous êtes dans l'attente du document ?
+Si le document est en cours d'édition (par exemple, votre avis d'imposition est en retard ou en cours de traitement par les impôts), vous pouvez généralement :
+*   **Envoyer un justificatif provisoire** (une attestation fiscale, une copie de déclaration de revenus, ou un justificatif de changement de situation).
+*   **Expliquer votre situation** dans l'espace contact de votre dossier pour informer l'administration que le document officiel va arriver.
+
+### 3. Cas particulier : Le changement de situation (perte de revenus)
+Si le justificatif manque parce que les revenus ont drastiquement baissé (chômage, retraite, divorce, décès des parents, etc.), **ce n'est pas un problème, c'est même prévu.**
+Dans ce cas, on ne se base pas sur l'avis d'imposition habituel (qui date de l'année N-2), mais sur vos revenus actuels. Vous devrez fournir des justificatifs récents (bulletins de salaire récents, attestation Pôle Emploi/France Travail, etc.) pour demander une **révision de votre situation** ou une aide d'urgence (FNAU).
+
+### Que devez-vous faire maintenant ?
+1.  **Contactez immédiatement l'organisme** auprès duquel vous faites votre demande de bourse (Crous, service social de votre école, mairie, etc.).
+2.  Expliquez-leur **pourquoi** le justificatif manque.
+3.  Demandez-leur quel document alternatif vous pouvez fournir en attendant.
+
+**Ne restez pas sans rien faire**, car les délais de traitement peuvent être longs et les dates limites de dépôt de dossier sont souvent strictes.","Non, un justificatif de revenu familial datant de moins de 12 mois doit obligatoirement être joint au dossier, faute de quoi la demande est considérée comme incomplète.",DOC-004,DOC-004
